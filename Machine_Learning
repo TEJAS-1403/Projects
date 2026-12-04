@@ -1,0 +1,221 @@
+# Machine Learning: Data Preprocessing & Regression
+
+A hands-on Machine Learning repository covering data preprocessing techniques and regression algorithms using Python and popular data science libraries.
+
+This repository demonstrates the fundamental workflow of preparing real-world datasets, transforming features, training regression models, and visualizing predictions using datasets obtained from Kaggle.
+
+## 📌 Project Overview
+
+This repository contains practical implementations of data preprocessing and regression models using Python.
+
+The project focuses on understanding how raw datasets are transformed into machine-learning-ready data and how regression algorithms learn relationships between independent and dependent variables to predict continuous numerical outputs.
+
+## 📂 Repository Structure
+
+```text
+Machine-Learning-Regression/
+│
+├── Data_preprocessing.ipynb
+│
+├── SimpleLinearRegression.ipynb
+│
+├── test.ipynb
+│
+├── multiple_linear_regression.ipynb
+│
+├── Data.csv
+├── salary_data.csv
+├── test.csv
+├── 50_Startups.csv
+│
+└── README.md
+```
+
+## 🛠️ Technologies & Libraries
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| NumPy | Numerical operations and array manipulation |
+| Pandas | Data loading and manipulation |
+| Matplotlib | Data visualization and plotting |
+| Scikit-learn | Data preprocessing and regression modelling |
+| Jupyter Notebook | Interactive development environment |
+
+## 📚 Notebooks & Implementations
+
+### 1. Data Preprocessing
+
+**File:** `Data_preprocessing.ipynb`
+
+Dataset: `Data.csv` (Kaggle)
+
+Implemented fundamental data preprocessing techniques:
+
+- Creating and preparing datasets.
+- Importing essential Python libraries.
+- Loading datasets using Pandas.
+- Handling missing values.
+- Encoding categorical variables using appropriate encoding techniques.
+- Splitting datasets into training and testing sets.
+- Feature scaling to normalize numerical features.
+
+**Key Learning:** Understanding how to clean and transform raw data before feeding it into a machine learning model.
+
+### 2. Simple Linear Regression
+
+**File:** `SimpleLinearRegression.ipynb`
+
+Dataset: `salary_data.csv` (Kaggle)
+
+Implemented a Simple Linear Regression model to understand the relationship between an independent variable and a dependent variable.
+
+Key implementations:
+
+- Data loading and preprocessing.
+- Training and testing dataset preparation.
+- Building a Simple Linear Regression model.
+- Training the model using training data.
+- Predicting outputs using user-provided input values.
+- Visualizing training and testing results using Matplotlib.
+
+**Key Learning:** Understanding how a regression model learns a linear relationship and makes numerical predictions.
+
+### 3. Regression Practice / Test Implementation
+
+**File:** `test.ipynb`
+
+Dataset: `test.csv` (Kaggle)
+
+An additional implementation focused on training a regression model using a dataset containing two features, `x` and `y`.
+
+This notebook provides practical experience with:
+
+- Loading and preparing the dataset.
+- Training a regression model.
+- Understanding relationships between input and output variables.
+- Generating predictions.
+
+**Key Learning:** Practicing the regression modelling workflow using another dataset.
+
+### 4. Multiple Linear Regression
+
+**File:** `multiple_linear_regression.ipynb`
+
+Dataset: `50_Startups.csv`
+
+Implemented Multiple Linear Regression to predict a continuous target variable using multiple independent features.
+
+Key implementations:
+
+- Loading the startup dataset.
+- Preparing independent and dependent variables.
+- Encoding categorical features where required.
+- Splitting the dataset into training and testing sets.
+- Training a Multiple Linear Regression model.
+- Predicting outputs using multiple input features.
+
+**Key Learning:** Understanding how multiple independent variables contribute to predicting a continuous target variable.
+
+## ⚙️ Data Preprocessing Workflow
+
+The repository covers the following fundamental preprocessing stages:
+
+```text
+       Raw Dataset
+            |
+            v
+    Import Libraries
+            |
+            v
+       Import Data
+            |
+            v
+   Handle Missing Values
+            |
+            v
+ Encode Categorical Data
+            |
+            v
+   Train-Test Splitting
+            |
+            v
+      Feature Scaling
+            |
+            v
+    Machine Learning Model
+```
+
+### Feature Scaling
+
+Feature scaling helps bring numerical features to comparable scales, preventing features with larger numerical ranges from dominating certain machine learning algorithms.
+
+This repository explores feature scaling with the aim of bringing standardized features approximately within the range of -3 to +3, where appropriate.
+
+## 🚀 Installation & Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/TEJAS-1403/Machine-Learning-Regression.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd Machine-Learning-Regression
+```
+
+### 3. Install Required Libraries
+
+```bash
+pip install numpy pandas matplotlib scikit-learn jupyter
+```
+
+### 4. Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+### 5. Run the Notebooks
+
+Open the required `.ipynb` file and execute the cells sequentially.
+
+## 🎯 Learning Outcomes
+
+Through these implementations, I gained practical experience with:
+
+- Data cleaning and preprocessing.
+- Handling missing data.
+- Encoding categorical variables.
+- Training and testing dataset splitting.
+- Feature scaling and normalization.
+- Simple Linear Regression.
+- Multiple Linear Regression.
+- Making predictions using trained models.
+- Visualizing regression results using Matplotlib.
+- Working with real-world datasets from Kaggle.
+
+## 🔮 Future Improvements
+
+- Implement Polynomial Regression.
+- Explore Decision Tree Regression.
+- Implement Random Forest Regression.
+- Evaluate models using MAE, MSE, RMSE and R² score.
+- Compare regression algorithms across different datasets.
+- Experiment with feature selection and model optimization.
+
+## 👨‍💻 Author
+
+**Tejas Samore**
+
+B.Tech Computer Science and Engineering (AI & ML)
+
+GitHub: [TEJAS-1403](https://github.com/TEJAS-1403)
+
+---
+
+⭐ If you find this repository useful, consider giving it a star!
+
+**Note:** This repository is part of my hands-on learning journey in Machine Learning, focusing on data preprocessing and regression algorithms.
